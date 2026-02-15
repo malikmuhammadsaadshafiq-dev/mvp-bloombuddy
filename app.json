@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "BloomBuddy",
+    "slug": "bloombuddy",
+    "version": "1.0.0",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FAF9F6",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bloombuddy.app"
+    },
+    "android": {
+      "package": "com.bloombuddy.app"
+    }
+  }
+}
